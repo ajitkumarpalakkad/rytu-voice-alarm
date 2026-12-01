@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Rytu Voice Alarm</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            color: #263238;
+            text-align: center;
+        }
+
+        header {
+            background: linear-gradient(135deg,
+                        #102a56, #2563eb);
+            color: white;
+            padding: 35px 20px;
+        }
+
+        h1 {
+            font-size: 34px;
+            margin: 15px 0;
+        }
+
+        .logo {
+            font-size: 65px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            margin: 20px 0;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #00000015;
+        }
+
+        .download {
+            display: inline-block;
+            background: #16803c;
+            color: white;
+            padding: 16px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .copy-button {
+            background: #2563eb;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .price {
+            font-size: 30px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        .features {
+            line-height: 2;
+        }
+
+        .note {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #102a56;
+            color: white;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⏰</div>
+
+    <h1>Rytu Voice Alarm</h1>
+
+    <h3>Your Voice. Your Alarm. Your Reminder.</h3>
+
+    <p>
+        Don't just set an alarm.
+        Give your alarm a voice!
+    </p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Personalised Voice Reminders</h2>
+
+        <p>
+            Record your own voice and set
+            personalised alarms for your
+            important daily activities.
+        </p>
+
+        <a class="download"
+           href="https://play.google.com/store/apps/details?id=com.ajitkumar.voice_alarm"
+           target="_blank"
+           rel="noopener noreferrer">
+            Download from Google Play
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>Useful for Everyday Life</h2>
+
+        <div class="features">
+            ⏰ Personalised wake-up alarms<br>
+            📚 Study and examination reminders<br>
+            📅 Meetings and appointments<br>
+            🏠 Daily activities<br>
+            💼 Business and work reminders<br>
+            🚆 Travel reminders<br>
+            🎂 Birthdays and special occasions<br>
+            🚶 Exercise and walking reminders
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Free Version</h2>
+
+        <div class="price">₹0</div>
+
+        <p>Set up to 2 voice alarms.</p>
+    </div>
+
+    <div class="card">
+        <h2>Premium Version</h2>
+
+        <div class="price">₹99</div>
+
+        <p>Set up to 10 voice alarms.</p>
+        <p>Import option included.</p>
+        <p>One-time payment.</p>
+        <p>No monthly subscription.</p>
+    </div>
+
+    <div class="card">
+        <h2>Download Rytu Voice Alarm</h2>
+
+        <a class="download"
+           href="https://play.google.com/store/apps/details?id=com.ajitkumar.voice_alarm"
+           target="_blank"
+           rel="noopener noreferrer">
+            Get it on Google Play
+        </a>
+
+        <p class="note">
+            If the download button does not work
+            inside Instagram, copy the link below
+            and paste it into Google Chrome.
+        </p>
+
+        <button class="copy-button"
+                onclick="copyLink()">
+            Copy Download Link
+        </button>
+
+        <p id="message" aria-live="polite"></p>
+
+        <p class="note">
+            You can also search for
+            "Rytu Voice Alarm" in Google Play Store.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2026 Rytu Voice Alarm.
+    All rights reserved.
+</footer>
+
+<script>
+    async function copyLink() {
+        const link =
+        "https://play.google.com/store/apps/details?id=com.ajitkumar.voice_alarm";
+
+        try {
+            await navigator.clipboard.writeText(link);
+
+            document.getElementById("message")
+                .textContent =
+                "Link copied! Open Google Chrome and paste it.";
+
+        } catch (error) {
+            document.getElementById("message")
+                .textContent =
+                "Please manually copy this link: " + link;
+        }
+    }
+</script>
+
+</body>
+</html>
