@@ -181,15 +181,27 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 8px 18px;
-            margin: 0 0 14px;
+            align-items: center;
+            gap: 4px 14px;
+            margin: 0 0 16px;
             padding: 0;
             list-style: none;
+            font-size: 16px;
         }
 
         .links a {
             display: inline-block;
             padding: 4px 2px;
+            font-weight: bold;
+        }
+
+        /* The separator is attached to the item before it, never the one
+           after, so a wrapped line starts with a link rather than a dot.
+           The last item has none. */
+        .links li:not(:last-child)::after {
+            content: "·";
+            margin-left: 14px;
+            color: #7d9fd4;
         }
     </style>
 </head>
