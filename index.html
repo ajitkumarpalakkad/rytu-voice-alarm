@@ -173,6 +173,24 @@
         footer a {
             color: #bfdbfe;
         }
+
+        /* Text links rather than the YouTube and Instagram logos: the brand
+           assets come with usage rules, and plain text stays legible when the
+           row wraps onto two lines on a narrow phone. */
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px 18px;
+            margin: 0 0 14px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .links a {
+            display: inline-block;
+            padding: 4px 2px;
+        }
     </style>
 </head>
 
@@ -311,13 +329,29 @@
 </div>
 
 <footer>
-    <p>
-        <a href="https://github.com/ajitkumarpalakkad/rytu-voice-alarm-privacy"
-           target="_blank"
-           rel="noopener noreferrer">
-            Privacy policy
-        </a>
-    </p>
+    <ul class="links">
+        <li>
+            <a href="https://www.youtube.com/@RytuVoiceAlarm"
+               target="_blank"
+               rel="noopener noreferrer">
+                Watch on YouTube
+            </a>
+        </li>
+        <li>
+            <a href="https://www.instagram.com/ajitkumar.palakkad/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Follow on Instagram
+            </a>
+        </li>
+        <li>
+            <a href="https://github.com/ajitkumarpalakkad/rytu-voice-alarm-privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+                Privacy policy
+            </a>
+        </li>
+    </ul>
 
     <p>
         The app does not collect, transmit or share any personal data.
