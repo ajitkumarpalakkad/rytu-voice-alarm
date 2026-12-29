@@ -163,6 +163,29 @@
             outline-offset: 3px;
         }
 
+        /* Both videos carry the same thumbnail artwork, so the language has
+           to be stated in words. Two equal buttons rather than one main and
+           one afterthought: in Kerala the Malayalam one is the likelier pick. */
+        .lang-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .lang {
+            display: inline-block;
+            border: 2px solid #2563eb;
+            color: #2563eb;
+            background: white;
+            padding: 11px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
         footer {
             background: #102a56;
             color: white;
@@ -257,18 +280,35 @@
         </p>
 
         <a class="video-link"
-           href="https://www.youtube.com/watch?v=SKliVeFF9Zw"
+           href="https://www.youtube.com/watch?v=w_UdLPtRrFE"
            target="_blank"
            rel="noopener noreferrer">
-            <img src="https://img.youtube.com/vi/SKliVeFF9Zw/maxresdefault.jpg"
+            <img src="https://img.youtube.com/vi/w_UdLPtRrFE/maxresdefault.jpg"
                  onerror="this.onerror=null;
-                          this.src='https://img.youtube.com/vi/SKliVeFF9Zw/hqdefault.jpg';"
+                          this.src='https://img.youtube.com/vi/w_UdLPtRrFE/hqdefault.jpg';"
                  alt="Watch the Rytu Voice Alarm tutorial on YouTube"
                  width="480"
                  height="270"
                  loading="lazy">
             <span class="play" aria-hidden="true"></span>
         </a>
+
+        <div class="lang-row">
+            <a class="lang"
+               href="https://www.youtube.com/watch?v=w_UdLPtRrFE"
+               target="_blank"
+               rel="noopener noreferrer">
+                ▶ Watch in English
+            </a>
+
+            <a class="lang"
+               lang="ml"
+               href="https://www.youtube.com/watch?v=__1SSXJkoa8"
+               target="_blank"
+               rel="noopener noreferrer">
+                ▶ മലയാളത്തിൽ കാണുക
+            </a>
+        </div>
 
         <p class="note">
             Opens on YouTube.
